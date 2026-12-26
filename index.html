@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tànnal : tu préfères ?</title>
+  <meta name="description" content="Le jeu de dilemmes à la sénégalaise, à jouer entre amis.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Tànnal</h1>
+    <!-- Les boutons de thème sont ajoutés ici par script.js -->
+    <nav id="themes" aria-label="Thèmes"></nav>
+  </header>
+
+  <!-- Écran de jeu -->
+  <main id="jeu">
+    <p class="info"><strong>Tu préfères…</strong> <span id="compteur"></span></p>
+    <div class="choix">
+      <button id="choix-a" class="carte a" aria-pressed="false"></button>
+      <span class="ou">ou</span>
+      <button id="choix-b" class="carte b" aria-pressed="false"></button>
+    </div>
+    <div class="actions">
+      <a id="partager" class="bouton clair" target="_blank" rel="noopener">Envoyer à un ami</a>
+      <button id="suivant" class="bouton">Suivant</button>
+    </div>
+  </main>
+
+  <!-- Écran de fin -->
+  <section id="fin" hidden>
+    <h2>C'est fini !</h2>
+    <p>Tu as vu toutes les questions de ce thème. Change de thème, ou recommence dans un autre ordre.</p>
+    <button id="rejouer" class="bouton">Rejouer</button>
+  </section>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
